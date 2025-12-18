@@ -1,0 +1,18 @@
+# python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# envs
+droneenv/
+.env/
+.venv/
+
+# vscode
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
